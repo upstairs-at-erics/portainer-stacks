@@ -1,3 +1,8 @@
+
+# This Traefik stack is suitable for deploying apps and api's. 
+# It will edirect http to https and if https will create certificates
+# It expects www. but will not handle APEX domain
+# Exposes insecure Dashboard over tailnet only
 version: "3.9"
 
 services:
