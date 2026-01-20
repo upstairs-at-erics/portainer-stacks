@@ -1,11 +1,6 @@
 # Portainer Stacks Repository
 
-This repository serves as the central location for all Docker stack files used within our Portainer environment.  
-It provides a structured, version-controlled home for the deployment of web applications, supporting services, and infrastructure components.
-
 ## Purpose
-
-A clean, organised collection of stack definitions that can be deployed directly through Portainer’s Git-based stack deployment feature.  
 
 - Consistent, repeatable deployments  
 - Clear version history and change tracking  
@@ -14,7 +9,7 @@ A clean, organised collection of stack definitions that can be deployed directly
 
 ## Web Application Hosting
 
-Many of the stacks in this repository are designed specifically for hosting web applications.  
+Many of the stacks in this repository are designed specifically for hosting api or dynamic apps.  
 They support:
 
 - **Port 80 (HTTP)** endpoints  
@@ -58,7 +53,7 @@ Portainer will pull the stack directly from GitHub and keep it in sync with futu
 
 - Ensure that any required environment variables or secrets are configured in Portainer before deployment.  
 - Certificate management is handled by the reverse proxy (e.g., Traefik) and not by individual stacks.  
-- Stacks are designed to run on Docker standalone Docker depending on the service.  
+- Stacks are designed to run on Docker standalone and have not been tested for swarm.  
 
 ---
 
